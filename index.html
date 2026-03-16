@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Audit Logging Architecture — Data Pipeline</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- ── Header ──────────────────────────────────────────────────────── -->
+<header>
+  <div class="header-top">
+    <div class="header-logo">
+      <span class="sys-label">System Design</span>
+      <h1>Audit<span>Log</span></h1>
+    </div>
+    <div class="header-meta">
+      <div class="meta-item">
+        <span class="meta-label">Status</span>
+        <span class="meta-value live">Ingestion Active</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Alerts</span>
+        <span class="meta-value warn">3 Open</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Retention</span>
+        <span class="meta-value">7-year archive</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Compliance</span>
+        <span class="meta-value">SOX · HIPAA · GDPR</span>
+      </div>
+      <div class="meta-item">
+        <span class="meta-label">Version</span>
+        <span class="meta-value">v2.4.1</span>
+      </div>
+    </div>
+  </div>
+
+  <nav class="header-nav">
+    <button class="nav-tab active">Full Pipeline</button>
+    <button class="nav-tab">Sources</button>
+    <button class="nav-tab">Storage</button>
+    <button class="nav-tab">Compliance</button>
+    <button class="nav-tab">Alerting</button>
+  </nav>
+</header>
+
+<!-- ── Main canvas ─────────────────────────────────────────────────── -->
+<div class="canvas">
+
+  <!-- Diagram -->
+  <main class="diagram-area">
+    <div class="diagram-title-row">
+      <h2>Data Pipeline Audit Logging</h2>
+      <span class="version-tag">Architecture · Rev 2.4</span>
+    </div>
+    <div id="diagramLayers"></div>
+  </main>
+
+  <!-- Sidebar -->
+  <aside class="sidebar">
+    <div class="sidebar-header">
+      <div class="sh-eyebrow" id="sidebarEyebrow">Select a node</div>
+      <div class="sh-title" id="sidebarTitle">— Details</div>
+    </div>
+    <div class="sidebar-body" id="sidebarBody">
+      <div class="sidebar-placeholder">
+        <div class="placeholder-icon">↖</div>
+        <div class="placeholder-text">Click any node<br>to view details,<br>schema &amp; checklist</div>
+      </div>
+    </div>
+  </aside>
+
+</div>
+
+<!-- ── Footer legend ───────────────────────────────────────────────── -->
+<footer>
+  <div class="legend-item">
+    <div class="legend-swatch" style="background:#c0392b"></div>
+    Ingestion / Compliance
+  </div>
+  <div class="legend-item">
+    <div class="legend-swatch" style="background:#1a5276"></div>
+    API / Enrichment
+  </div>
+  <div class="legend-item">
+    <div class="legend-swatch" style="background:#2c7a4b"></div>
+    ETL / Hot / SIEM
+  </div>
+  <div class="legend-item">
+    <div class="legend-swatch" style="background:#6c3483"></div>
+    IAM / Cold Archive
+  </div>
+  <div class="legend-item">
+    <div class="legend-swatch" style="background:#f39c12"></div>
+    Detection
+  </div>
+  <span class="hint">Click any node → view schema &amp; checklist</span>
+</footer>
+
+<script src="diagram.js"></script>
+</body>
+</html>
